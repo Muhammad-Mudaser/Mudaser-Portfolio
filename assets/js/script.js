@@ -69,18 +69,24 @@ document.addEventListener('visibilitychange',
     });
 
 
-// <!-- typed js effect starts -->
+// Typed.js professional title animation
 var typed = new Typed(".typing-text", {
-    strings: [ 
-        "Data Automation Engineer",
+    strings: [
+        "Software Developer",
+        "ERP Application Developer",
         "Data Analyst",
-        "Aspiring Data Engineer"],
+        "Data Automation Engineer",
+        "Aspiring Data Engineer"
+    ],
     loop: true,
-    typeSpeed: 50,
-    backSpeed: 25,
-    backDelay: 500,
+    typeSpeed: 55,
+    backSpeed: 30,
+    backDelay: 1400,
+    startDelay: 300,
+    smartBackspace: true,
+    showCursor: true,
+    cursorChar: "|"
 });
-// <!-- typed js effect ends -->
 
 async function fetchData(type = "skills") {
     let response
