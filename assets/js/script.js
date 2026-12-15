@@ -74,9 +74,7 @@ var typed = new Typed(".typing-text", {
     strings: [
         "Software Developer",
         "ERP Application Developer",
-        "Data Analyst",
-        "Data Automation Engineer",
-        "Aspiring Data Engineer"
+        "Full Stack Web Developer"
     ],
     loop: true,
     typeSpeed: 55,
