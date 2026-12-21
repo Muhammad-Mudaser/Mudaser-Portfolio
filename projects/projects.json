@@ -1,30 +1,29 @@
 [
-{
-    "name": "Real-time Data Pipeline",
-    "desc": "End-to-end streaming pipeline using Kafka, Spark Streaming, and PostgreSQL. Ingests, processes, and stores live user event data for analytics.",
-    "image": "Data-Pipeline",
-    "category": "data-engineering",
+  {
+    "name": "LeadPulse AI — Lead Qualification System",
+    "desc": "End-to-end inbound lead qualification, CRM logging, and automated inspection booking workflow using Make.com, Google Gemini API, Google Sheets, Google Calendar, and Gmail.",
+    "image": "leadpulse",
+    "category": "automation",
     "links": {
-      "code": "https://github.com/Muhammad-Mudaser/user-event-streaming-pipeline"
+      "code": "https://github.com/Muhammad-Mudaser/LeadPulse-AI-Lead-Qualification-System"
     }
   },
   {
-    "name": "ETL Automation Project",
-    "desc": "Automated ETL workflow using Python and Apache Airflow. Cleans, transforms, and loads CSV/JSON datasets into PostgreSQL for analytics.",
-    "image": "ETL",
-    "category": "data-engineering",
+    "name": "BotanyBot.AI",
+    "desc": "Full-stack AI-based plant identification and disease detection application developed using React.js for the frontend, Flask for the backend, and MongoDB for data management.",
+    "image": "botanybot",
+    "category": "fullstack",
     "links": {
-      "code": "https://github.com/Muhammad-Mudaser/batch-analytics-etl-pipeline"
+      "code": "https://github.com/Muhammad-Mudaser"
     }
   },
   {
-    "name": "Social Media Sentiment Analysis",
-    "desc": "Streamed tweets using Python & Kafka, performed sentiment analysis with Python, and visualized insights using Power BI / Tableau.",
-    "image": "social-media-analysis",
-    "category": "data-analytics",
+    "name": "GMaps Business Extractor",
+    "desc": "Chrome extension (Manifest V3) that collects business data from Google Maps search results with automated scrolling, dashboard display, and CSV export.",
+    "image": "gmaps-extractor",
+    "category": "automation",
     "links": {
-      "code": "https://github.com/Muhammad-Mudaser/feature-store-data-pipeline"
+      "code": "https://github.com/Muhammad-Mudaser"
     }
   }
-  
 ]
