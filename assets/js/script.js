@@ -90,7 +90,7 @@ function showSkills(skills) {
     skillsContainer.replaceChildren();
 
     skills.forEach((category, categoryIndex) => {
-        const categoryElement = document.createElement("section");
+        const categoryElement = document.createElement("div");
         const heading = document.createElement("h3");
         const categoryIcon = document.createElement("span");
         const categoryIconInner = document.createElement("i");
