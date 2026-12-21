@@ -10,7 +10,9 @@
       { "name": "Entity Framework", "icon": "fas fa-cubes", "accent": "129, 140, 248" },
       { "name": "SQL Server", "icon": "fas fa-database", "accent": "244, 63, 94" },
       { "name": "Telerik UI", "icon": "fas fa-sliders-h", "accent": "16, 185, 129" },
-      { "name": "C1 FlexReport", "icon": "fas fa-file-alt", "accent": "245, 158, 11" }
+      { "name": "C1 FlexReport", "icon": "fas fa-file-alt", "accent": "245, 158, 11" },
+      { "name": "RDLC Report", "icon": "fas fa-file-invoice", "accent": "59, 130, 246" },
+      { "name": "Crystal SAP Report", "icon": "fas fa-chart-pie", "accent": "236, 72, 153" }
     ]
   },
   {
