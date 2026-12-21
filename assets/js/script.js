@@ -37,7 +37,93 @@ $(document).ready(function () {
         }, 500, 'linear')
     });
 
-    // Contact form submits natively to Formspree configured in index.html
+    // Fast AJAX contact form submission with timeout and mailto fallback
+    const contactForm = document.getElementById('contact-form');
+    const submitBtn = document.getElementById('contact-submit-btn');
+    const formStatus = document.getElementById('form-status');
+
+    if (contactForm && submitBtn && formStatus) {
+        const emailInput = contactForm.querySelector('input[name="email"]');
+        if (emailInput) {
+            emailInput.addEventListener('input', function () {
+                const start = this.selectionStart;
+                const end = this.selectionEnd;
+                this.value = this.value.toLowerCase();
+                if (start !== null && end !== null) {
+                    this.setSelectionRange(start, end);
+                }
+            });
+        }
+
+        contactForm.addEventListener('submit', async function (e) {
+            e.preventDefault();
+
+            const name = (contactForm.querySelector('input[name="name"]')?.value || '').trim();
+            const email = (contactForm.querySelector('input[name="email"]')?.value || '').trim().toLowerCase();
+            const phone = (contactForm.querySelector('input[name="phone"]')?.value || '').trim();
+            const message = (contactForm.querySelector('textarea[name="message"]')?.value || '').trim();
+
+            if (!name || !email || !message) {
+                formStatus.className = 'form-status error';
+                formStatus.textContent = 'Please fill in your name, email, and message.';
+                return;
+            }
+
+            const btnText = submitBtn.querySelector('.btn-text');
+            submitBtn.disabled = true;
+            if (btnText) btnText.textContent = 'Sending...';
+            formStatus.className = 'form-status loading';
+            formStatus.textContent = 'Sending your message...';
+
+            const controller = new AbortController();
+            const timeoutId = setTimeout(() => controller.abort(), 10000);
+
+            try {
+                const response = await fetch('https://formsubmit.co/ajax/m.mudaser101@gmail.com', {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json',
+                        'Accept': 'application/json'
+                    },
+                    body: JSON.stringify({
+                        name: name,
+                        email: email,
+                        phone: phone || 'Not provided',
+                        message: message,
+                        _subject: 'New Message from Mudaser Portfolio',
+                        _template: 'table',
+                        _captcha: 'false'
+                    }),
+                    signal: controller.signal
+                });
+
+                clearTimeout(timeoutId);
+
+                if (response.ok) {
+                    formStatus.className = 'form-status success';
+                    formStatus.textContent = 'Thank you! Your message has been sent successfully.';
+                    contactForm.reset();
+                } else {
+                    throw new Error(`Server responded with status ${response.status}`);
+                }
+            } catch (err) {
+                clearTimeout(timeoutId);
+                const subject = encodeURIComponent(`Portfolio Contact from ${name}`);
+                const body = encodeURIComponent(
+                    `Name: ${name}\nEmail: ${email}\nPhone: ${phone || 'Not provided'}\n\nMessage:\n${message}`
+                );
+                const mailtoUrl = `mailto:m.mudaser101@gmail.com?subject=${subject}&body=${body}`;
+
+                formStatus.className = 'form-status error';
+                formStatus.innerHTML =
+                    'The form server is currently busy. ' +
+                    `<a href="${mailtoUrl}" class="mailto-fallback">Click here to send via your email app</a>.`;
+            } finally {
+                submitBtn.disabled = false;
+                if (btnText) btnText.textContent = 'Submit';
+            }
+        });
+    }
 
 });
 

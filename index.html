@@ -74,7 +74,7 @@
                 <li>
                     <a class="linkedin"
                        aria-label="LinkedIn"
-                       href="https://www.linkedin.com/in/muhammad-mudaser-data-analyst/"
+                       href="https://www.linkedin.com/in/muhammad-mudaser-software-dev/"
                        target="_blank"
                        rel="noopener noreferrer">
                         <i class="fab fa-linkedin"></i>
@@ -630,6 +630,9 @@
                         <input type="email"
                                name="email"
                                placeholder="Email"
+                               autocapitalize="none"
+                               autocomplete="email"
+                               spellcheck="false"
                                required>
 
                         <i class="fas fa-envelope"></i>
@@ -663,11 +666,13 @@
 
                 <div class="button-area">
 
-                    <button type="submit">
-                        Submit <i class="fa fa-paper-plane"></i>
+                    <button type="submit" id="contact-submit-btn">
+                        <span class="btn-text">Submit</span> <i class="fa fa-paper-plane"></i>
                     </button>
 
                 </div>
+
+                <div id="form-status" class="form-status" role="status" aria-live="polite"></div>
 
             </form>
 
@@ -756,7 +761,7 @@
 
             <div class="share">
 
-                <a href="https://www.linkedin.com/in/muhammad-mudaser-data-analyst/"
+                <a href="https://www.linkedin.com/in/muhammad-mudaser-software-dev/"
                    class="fab fa-linkedin"
                    aria-label="LinkedIn"
                    target="_blank"
