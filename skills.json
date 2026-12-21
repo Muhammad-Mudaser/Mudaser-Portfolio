@@ -1,86 +1,117 @@
-[   
-    
+[
+  // Core ERP & Application Development
   {
-    "name": "Excel",
-    "icon": "https://img.icons8.com/color/48/000000/microsoft-excel-2019.png"
+    "name": "C#",
+    "icon": "https://img.icons8.com/color/48/c-sharp-logo.png"
   },
   {
-    "name": "SQL",
-    "icon": "https://img.icons8.com/color/48/000000/sql.png"
+    "name": ".NET Framework 4.8",
+    "icon": "https://img.icons8.com/color/48/net-framework.png"
   },
   {
-    "name": "Power BI",
-    "icon": "https://img.icons8.com/color/48/000000/power-bi.png"
+    "name": "Windows Forms",
+    "icon": "https://img.icons8.com/color/48/windows-10.png"
   },
   {
-    "name": "Tableau",
-    "icon": "https://img.icons8.com/color/48/000000/tableau-software.png"
+    "name": "Microsoft SQL Server",
+    "icon": "https://img.icons8.com/color/48/microsoft-sql-server.png"
   },
-  
   {
-    "name": "Python Automation",
-    "icon": "https://img.icons8.com/color/48/000000/python.png"
+    "name": "Entity Framework",
+    "icon": "https://img.icons8.com/color/48/c-sharp-logo.png"
   },
+  {
+    "name": "LINQ",
+    "icon": "https://img.icons8.com/color/48/c-sharp-logo.png"
+  },
+  {
+    "name": "Telerik UI",
+    "icon": "https://img.icons8.com/color/48/windows-10.png"
+  },
+
+  // Frontend Development
+  {
+    "name": "JavaScript",
+    "icon": "https://img.icons8.com/color/48/javascript--v1.png"
+  },
+  {
+    "name": "React.js",
+    "icon": "https://img.icons8.com/color/48/react-native.png"
+  },
+  {
+    "name": "HTML5",
+    "icon": "https://img.icons8.com/color/48/html-5--v1.png"
+  },
+  {
+    "name": "CSS3",
+    "icon": "https://img.icons8.com/color/48/css3.png"
+  },
+
+  // Database Technologies
+  {
+    "name": "Oracle Database (Basic)",
+    "icon": "https://img.icons8.com/color/48/oracle-logo.png"
+  },
+  {
+    "name": "Oracle APEX (Basic)",
+    "icon": "https://img.icons8.com/color/48/oracle-logo.png"
+  },
+  {
+    "name": "MySQL",
+    "icon": "https://img.icons8.com/color/48/mysql-logo.png"
+  },
+  {
+    "name": "MongoDB",
+    "icon": "https://img.icons8.com/color/48/mongodb.png"
+  },
+
+  // Backend & API Development
+  {
+    "name": "Python",
+    "icon": "https://img.icons8.com/color/48/python.png"
+  },
+  {
+    "name": "Flask",
+    "icon": "https://img.icons8.com/color/48/flask.png"
+  },
+  {
+    "name": "REST APIs",
+    "icon": "https://img.icons8.com/color/48/api.png"
+  },
+
+  // Automation & Data Processing
   {
     "name": "Selenium",
-    "icon": "https://img.icons8.com/color/48/000000/selenium-test-automation.png"
-  },
-  
-  {
-    "name": "Apache Spark",
-    "icon": "https://img.icons8.com/color/48/000000/apache-spark.png"
-  },
-  
-  {
-    "name": "Docker",
-    "icon": "https://img.icons8.com/color/48/000000/docker.png"
-  },
- 
-  {
-    "name": "PostgreSQL",
-    "icon": "https://img.icons8.com/color/48/000000/postgreesql.png"
+    "icon": "https://img.icons8.com/color/48/selenium-test-automation.png"
   },
   {
-    "name": "AWS",
-    "icon": "https://img.icons8.com/color/48/000000/amazon-web-services.png"
+    "name": "Playwright",
+    "icon": "https://img.icons8.com/color/48/playwright.png"
   },
   {
-  "name": "Apache Kafka",
-  "icon": "https://img.icons8.com/color/48/000000/apache-kafka.png"
+    "name": "BeautifulSoup",
+    "icon": "https://img.icons8.com/color/48/python.png"
   },
   {
-  "name": "Apache Airflow",
-  "icon": "https://img.icons8.com/color/48/000000/apache-airflow.png"
+    "name": "Pandas",
+    "icon": "https://img.icons8.com/color/48/python.png"
   },
 
+  // Development Tools
   {
-    "name": "Amazon SageMaker",
-    "icon": "https://img.icons8.com/color/48/000000/amazon-web-services.png"
+    "name": "Visual Studio",
+    "icon": "https://img.icons8.com/color/48/visual-studio.png"
   },
-
-    {
-        "name": "HTML5",
-        "icon": "https://img.icons8.com/color/48/000000/html-5--v1.png"
-    },
-    {
-        "name": "JavaScript",
-        "icon": "https://img.icons8.com/color/48/000000/javascript--v1.png"
-    },
-    {
-        "name": "C++",
-        "icon": "https://img.icons8.com/color/48/000000/c-plus-plus-logo.png"
-    },
-    {
-        "name": "MongoDB",
-        "icon": "https://img.icons8.com/color/48/000000/mongodb.png"
-    },
-    {
-        "name": "MySQL",
-        "icon": "https://img.icons8.com/color/48/000000/mysql-logo.png"
-    },
-    {
-        "name": "GitHub",
-        "icon": "https://img.icons8.com/glyph-neue/48/ffffff/github.png"
-    }
-    
+  {
+    "name": "SQL Server Management Studio",
+    "icon": "https://img.icons8.com/color/48/database.png"
+  },
+  {
+    "name": "Git",
+    "icon": "https://img.icons8.com/color/48/git.png"
+  },
+  {
+    "name": "GitHub",
+    "icon": "https://img.icons8.com/glyph-neue/48/ffffff/github.png"
+  }
 ]
