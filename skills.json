@@ -1,117 +1,54 @@
 [
-  // Core ERP & Application Development
   {
-    "name": "C#",
-    "icon": "https://img.icons8.com/color/48/c-sharp-logo.png"
+    "name": "Enterprise & ERP Development",
+    "icon": "fas fa-building",
+    "accent": "99, 102, 241",
+    "skills": [
+      { "name": "C#", "icon": "fas fa-code", "accent": "99, 102, 241" },
+      { "name": ".NET Framework 4.8", "icon": "fas fa-layer-group", "accent": "168, 85, 247" },
+      { "name": "Windows Forms", "icon": "fab fa-windows", "accent": "56, 189, 248" },
+      { "name": "Entity Framework", "icon": "fas fa-cubes", "accent": "129, 140, 248" },
+      { "name": "SQL Server", "icon": "fas fa-database", "accent": "244, 63, 94" },
+      { "name": "Telerik UI", "icon": "fas fa-sliders-h", "accent": "16, 185, 129" },
+      { "name": "C1 FlexReport", "icon": "fas fa-file-alt", "accent": "245, 158, 11" }
+    ]
   },
   {
-    "name": ".NET Framework 4.8",
-    "icon": "https://img.icons8.com/color/48/net-framework.png"
+    "name": "Frontend Development",
+    "icon": "fas fa-laptop-code",
+    "accent": "34, 211, 238",
+    "skills": [
+      { "name": "JavaScript", "icon": "fab fa-js-square", "accent": "250, 204, 21" },
+      { "name": "React.js", "icon": "fab fa-react", "accent": "56, 189, 248" },
+      { "name": "HTML5", "icon": "fab fa-html5", "accent": "249, 115, 22" },
+      { "name": "CSS3", "icon": "fab fa-css3-alt", "accent": "59, 130, 246" }
+    ]
   },
   {
-    "name": "Windows Forms",
-    "icon": "https://img.icons8.com/color/48/windows-10.png"
+    "name": "Backend & Databases",
+    "icon": "fas fa-server",
+    "accent": "52, 211, 153",
+    "skills": [
+      { "name": "Python", "icon": "fab fa-python", "accent": "250, 204, 21" },
+      { "name": "Flask", "icon": "fas fa-flask", "accent": "45, 212, 191" },
+      { "name": "Microsoft SQL Server", "icon": "fas fa-server", "accent": "244, 63, 94" },
+      { "name": "MySQL", "icon": "fas fa-database", "accent": "56, 189, 248" },
+      { "name": "MongoDB", "icon": "fas fa-leaf", "accent": "34, 197, 94" },
+      { "name": "Oracle Database (Basic)", "icon": "fas fa-hdd", "accent": "251, 113, 133" },
+      { "name": "Oracle APEX (Basic Hands-on)", "icon": "fas fa-table", "accent": "251, 146, 60" }
+    ]
   },
   {
-    "name": "Microsoft SQL Server",
-    "icon": "https://img.icons8.com/color/48/microsoft-sql-server.png"
-  },
-  {
-    "name": "Entity Framework",
-    "icon": "https://img.icons8.com/color/48/c-sharp-logo.png"
-  },
-  {
-    "name": "LINQ",
-    "icon": "https://img.icons8.com/color/48/c-sharp-logo.png"
-  },
-  {
-    "name": "Telerik UI",
-    "icon": "https://img.icons8.com/color/48/windows-10.png"
-  },
-
-  // Frontend Development
-  {
-    "name": "JavaScript",
-    "icon": "https://img.icons8.com/color/48/javascript--v1.png"
-  },
-  {
-    "name": "React.js",
-    "icon": "https://img.icons8.com/color/48/react-native.png"
-  },
-  {
-    "name": "HTML5",
-    "icon": "https://img.icons8.com/color/48/html-5--v1.png"
-  },
-  {
-    "name": "CSS3",
-    "icon": "https://img.icons8.com/color/48/css3.png"
-  },
-
-  // Database Technologies
-  {
-    "name": "Oracle Database (Basic)",
-    "icon": "https://img.icons8.com/color/48/oracle-logo.png"
-  },
-  {
-    "name": "Oracle APEX (Basic)",
-    "icon": "https://img.icons8.com/color/48/oracle-logo.png"
-  },
-  {
-    "name": "MySQL",
-    "icon": "https://img.icons8.com/color/48/mysql-logo.png"
-  },
-  {
-    "name": "MongoDB",
-    "icon": "https://img.icons8.com/color/48/mongodb.png"
-  },
-
-  // Backend & API Development
-  {
-    "name": "Python",
-    "icon": "https://img.icons8.com/color/48/python.png"
-  },
-  {
-    "name": "Flask",
-    "icon": "https://img.icons8.com/color/48/flask.png"
-  },
-  {
-    "name": "REST APIs",
-    "icon": "https://img.icons8.com/color/48/api.png"
-  },
-
-  // Automation & Data Processing
-  {
-    "name": "Selenium",
-    "icon": "https://img.icons8.com/color/48/selenium-test-automation.png"
-  },
-  {
-    "name": "Playwright",
-    "icon": "https://img.icons8.com/color/48/playwright.png"
-  },
-  {
-    "name": "BeautifulSoup",
-    "icon": "https://img.icons8.com/color/48/python.png"
-  },
-  {
-    "name": "Pandas",
-    "icon": "https://img.icons8.com/color/48/python.png"
-  },
-
-  // Development Tools
-  {
-    "name": "Visual Studio",
-    "icon": "https://img.icons8.com/color/48/visual-studio.png"
-  },
-  {
-    "name": "SQL Server Management Studio",
-    "icon": "https://img.icons8.com/color/48/database.png"
-  },
-  {
-    "name": "Git",
-    "icon": "https://img.icons8.com/color/48/git.png"
-  },
-  {
-    "name": "GitHub",
-    "icon": "https://img.icons8.com/glyph-neue/48/ffffff/github.png"
+    "name": "Automation & Tools",
+    "icon": "fas fa-cogs",
+    "accent": "251, 146, 60",
+    "skills": [
+      { "name": "Selenium", "icon": "fas fa-vial", "accent": "74, 222, 128" },
+      { "name": "Playwright", "icon": "fas fa-theater-masks", "accent": "129, 140, 248" },
+      { "name": "BeautifulSoup", "icon": "fas fa-spider", "accent": "251, 146, 60" },
+      { "name": "Pandas", "icon": "fas fa-chart-bar", "accent": "192, 132, 252" },
+      { "name": "Git", "icon": "fab fa-git-alt", "accent": "249, 115, 22" },
+      { "name": "GitHub", "icon": "fab fa-github", "accent": "226, 232, 240" }
+    ]
   }
 ]

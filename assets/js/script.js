@@ -97,18 +97,71 @@ async function fetchData(type = "skills") {
 }
 
 function showSkills(skills) {
-    let skillsContainer = document.getElementById("skillsContainer");
-    let skillHTML = "";
-    skills.forEach(skill => {
-        skillHTML += `
-        <div class="bar">
-              <div class="info">
-                <img src=${skill.icon} alt="skill" />
-                <span>${skill.name}</span>
-              </div>
-            </div>`
+    const skillsContainer = document.getElementById("skillsContainer");
+    if (!skillsContainer) {
+        return;
+    }
+
+    skillsContainer.replaceChildren();
+
+    skills.forEach((category, categoryIndex) => {
+        const categoryElement = document.createElement("section");
+        const heading = document.createElement("h3");
+        const categoryIcon = document.createElement("span");
+        const categoryIconInner = document.createElement("i");
+        const categoryTitleText = document.createElement("span");
+        const skillGrid = document.createElement("div");
+        const headingId = `skill-category-${categoryIndex + 1}`;
+
+        categoryElement.className = "skill-category";
+        categoryElement.style.setProperty("--category-accent-rgb", category.accent);
+
+        heading.className = "skill-category-title";
+        heading.id = headingId;
+
+        categoryIcon.className = "skill-category-icon";
+        categoryIcon.setAttribute("aria-hidden", "true");
+        categoryIconInner.className = category.icon || "fas fa-code";
+        categoryIcon.appendChild(categoryIconInner);
+
+        categoryTitleText.textContent = category.name;
+        heading.append(categoryIcon, categoryTitleText);
+
+        skillGrid.className = "skill-grid";
+        skillGrid.setAttribute("role", "list");
+        skillGrid.setAttribute("aria-labelledby", headingId);
+
+        category.skills.forEach(skill => {
+            const card = document.createElement("div");
+            const iconWrap = document.createElement("div");
+            const icon = document.createElement("i");
+            const name = document.createElement("span");
+
+            card.className = "skill-card";
+            if (skill.name.length > 22) {
+                card.classList.add("skill-card--wide");
+            }
+            card.setAttribute("role", "listitem");
+            card.style.setProperty("--skill-accent-rgb", skill.accent);
+
+            iconWrap.className = "skill-card-icon-wrap";
+            iconWrap.setAttribute("aria-hidden", "true");
+            icon.className = `skill-card-icon ${skill.icon}`;
+            iconWrap.appendChild(icon);
+
+            name.className = "skill-card-name";
+            name.textContent = skill.name;
+
+            card.append(iconWrap, name);
+            skillGrid.appendChild(card);
+        });
+
+        categoryElement.append(heading, skillGrid);
+        skillsContainer.appendChild(categoryElement);
     });
-    skillsContainer.innerHTML = skillHTML;
+
+    srtop.reveal('.skills .skill-category', { interval: 200 });
+    srtop.reveal('.skills .skill-card', { interval: 50 });
 }
 
 function showProjects(projects) {
@@ -153,8 +206,12 @@ function showProjects(projects) {
 
 }
 
-fetchData().then(data => {
-    showSkills(data);
+fetchData().then(showSkills).catch(error => {
+    console.error("Unable to load skills:", error);
+    const skillsContainer = document.getElementById("skillsContainer");
+    if (skillsContainer) {
+        skillsContainer.textContent = "Skills are temporarily unavailable.";
+    }
 });
 
 fetchData("projects").then(data => {
@@ -241,7 +298,6 @@ srtop.reveal('.about .content .resumebtn', { delay: 200 });
 
 /* SCROLL SKILLS */
 srtop.reveal('.skills .container', { interval: 200 });
-srtop.reveal('.skills .container .bar', { delay: 400 });
 
 /* SCROLL EDUCATION */
 srtop.reveal('.education .box', { interval: 200 });
